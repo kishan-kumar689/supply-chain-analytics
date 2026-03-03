@@ -1,0 +1,40 @@
+{
+    "name": "Supply Chain Corporate",
+    "dataColors": [
+        "#F4C542",
+        "#4A90D9",
+        "#E74C3C",
+        "#2ECC71",
+        "#9B59B6",
+        "#1ABC9C"
+    ],
+    "background": "#1B2A4A",
+    "foreground": "#FFFFFF",
+    "tableAccent": "#F4C542",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [
+                    {
+                        "color": {
+                            "solid": {
+                                "color": "#243656"
+                            }
+                        }
+                    }
+                ],
+                "title": [
+                    {
+                        "fontColor": {
+                            "solid": {
+                                "color": "#FFFFFF"
+                            }
+                        },
+                        "fontSize": 14,
+                        "fontFamily": "Segoe UI"
+                    }
+                ]
+            }
+        }
+    }
+}

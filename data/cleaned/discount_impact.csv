@@ -1,0 +1,5 @@
+Discount_Band,Total_Orders,Avg_Margin_Pct,Loss_Orders,Loss_Order_Pct
+No Discount,10028,12.73,1843,18.38
+Low (0-10%),80230,12.18,14891,18.56
+High (20%+),20058,11.95,3817,19.03
+Medium (10-20%),70203,11.81,13233,18.85
